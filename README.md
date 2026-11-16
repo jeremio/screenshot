@@ -453,3 +453,7 @@ Consultez le fichier [ROADMAP.md](./ROADMAP.md) pour découvrir les fonctionnali
 ## Licence
 
 MIT
+
+## Licence
+
+Code sous [licence MIT](LICENSE).
